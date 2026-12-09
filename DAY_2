@@ -45,5 +45,19 @@ class Main{
        System.out.print(ch);
     }
 }
-
+6. EQUAL OR NOT
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+     Scanner sc =  new Scanner (System.in);
+     int a=sc.nextInt();
+     if (a==0)
+     System.out.println("Equal");
+     else
+     System.out.println("Not Equal");
+     
+    }
+}
+7.GREATEST OF 
 
