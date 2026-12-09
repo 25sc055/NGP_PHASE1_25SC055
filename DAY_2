@@ -4,6 +4,7 @@ class Main{
         System .out.println("NGP  \"cs \" batch");
     }
 }
+
 2.USING SCANNER UNIT DIGIT:
 import java.util.*;
 class Main{
@@ -11,4 +12,18 @@ class Main{
         Scanner obj = new Scanner(System.in);
         int a=obj.nextInt();
         System.out.print(a%10);
-3.
+    }
+}
+3.TO GET THE FLOAT VALUE
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+     Scanner sc =  new Scanner (System.in);
+     Float a = sc.nextFloat();
+     System.out.println("The give float is:"+a);
+     
+    }
+}
+
+
