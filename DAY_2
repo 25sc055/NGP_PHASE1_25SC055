@@ -59,5 +59,83 @@ class Main
      
     }
 }
-7.GREATEST OF 
+7.
+NANDHANA G 25SC027
+2:37 PM (1 minute ago)
+to me
+
+7.GREATER VALUE:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        int b=obj.nextInt();
+        if(a>b){
+            System.out.println(a+ "is greater");
+            }else{
+                System.out.println(b+ "is greater");
+            }
+        }
+    }
+8.POSITIVE OR NEGATIVE:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a>0){
+            System.out.println("Positive");
+            }else if(a<0){
+                System.out.println("Negative ");
+            }else{
+                System.out.println("Zero");
+            }
+        }
+    }
+9.DIVISIBLE BY 3:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a%3==0){
+            System.out.println("DIVISIBLE BY 3");
+        }else{
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS " +a%3);
+        }
+           
+        }
+    }
+10.
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a%3==0 && a%5==0){
+            System.out.print("HiHello");
+        }else if(a%5==0){
+            System.out.print("Hello");
+        }else if(a%3==0){
+            System.out.print("Hello");
+        }
+           
+        }
+    }
+11.LEAP YEAR OR NOT LEAP YEAR:
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner obj = new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a%4==0 || (a%400==0 && a%100!=0)){
+            System.out.print("The given year is leap year");
+        }else{
+            System.out.print("The given year is not a leap year");
+        }
+           
+        }
+    }
+
 
