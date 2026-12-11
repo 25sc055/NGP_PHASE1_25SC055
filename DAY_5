@@ -30,7 +30,8 @@ class Main{
                 System.out.print(" ");
             }
         }
-    }3. Number Pattern
+    }
+3. Number Pattern
 import java .util.*;
 class Main{
     public static void main (String[] args) {
