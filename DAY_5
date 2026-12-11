@@ -15,7 +15,8 @@ class Main{
         }
     }
 }
-Data Structures 
+4. THEORY
+DATA STRUCTURE:
 • When memory is allocated continuously, the memory blocks are 
 organized in a systematic manner. 
 • Data from the program is stored in the main memory (RAM). To store 
@@ -56,3 +57,18 @@ Advantages of Array
 4. Reduces the number of variables.  
 Syntax: 
 datatype arrayname[]=new datatype[];
+
+5.BASIC ARRAY PROGRAM 
+import java .util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System .in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for (int i =0;i< n;i++)
+        arr[i]=sc.nextInt();
+        for (int i =0;i< n;i++)
+        System.out.print(arr[i]+" ");
+       
+    }
+}
