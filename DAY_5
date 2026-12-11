@@ -158,7 +158,7 @@ class Main{
         System.out.println("The value of b "+b);
     }
 }
-import java .util.*;
+9.import java .util.*;
 class Main{
     public static void main (String[] args) {
         Scanner sc = new Scanner (System.in);
@@ -179,3 +179,103 @@ class Main{
         System.out.print(arr[i]+" ");
      }
 }
+10.SUM OF ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n =  sc.nextInt();
+        int sum= 0;
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++)
+        arr[i] = sc.nextInt();
+        {
+        for(int i=0;i<n;i++)
+        sum = sum+arr[i];
+           
+        }
+        System.out.print(sum);
+    }
+}
+11.DISPLAY EVEN & ODD COUNT:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n =  sc.nextInt();
+        int evencount =0,oddcount =0;
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++){
+        arr[i] = sc.nextInt();
+        if(arr[i]%2==0)
+        evencount++;
+        else
+        oddcount++;
+    }
+    System.out.println(" Even count"+ evencount);
+    System.out.println(" Odd count"+ oddcount);
+}
+}
+
+12.SWAPPING 2 VALUE WITHOUT USING 3rd VARIABLE & ARITHMETIC OPERATION:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a =  sc.nextInt();
+        int b = sc.nextInt();
+        a = a^b;
+        b = a^b;
+        a = a^b;
+        System.out.print(a +" ");
+        System.out.print(b +" ");
+} }
+13.SWAPPING 2VALUE USING TEMP:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a =  sc.nextInt();
+        int b = sc.nextInt();
+        int temp;
+        a=b;
+        temp=b;
+        System.out.print(a +" ");
+        System.out.print(b +" ");
+} }
+14.REVERSE NUMBER IN ARRAY:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n =  sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++)
+        arr[i] =sc.nextInt();
+        for(int i=n-1;i>=0;i--)
+        System.out.print(arr[i]);
+       
+       
+}  }
+15.ARRAY SHOULD BE DIVIDE BY 3 & NUMBER SHOULD BE EVEN FIND ITS AVERAGE:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n =  sc.nextInt();
+        int arr[] = new int[n];
+        int a =0;
+        int c =0;
+        float avg;
+        for(int i=0;i<n;i++){
+        arr[i] =sc.nextInt();
+        if(arr[i]%3==0 && arr[i]%2==0){
+        c++;
+        a = a+arr[i];
+        }}
+        avg = (float)a/c;
+        System.out.printf("%.2f",avg);
+       
+    }    
+}  
+
