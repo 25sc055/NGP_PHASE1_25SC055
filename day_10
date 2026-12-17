@@ -18,3 +18,39 @@ class Main{
         f.gen1();   
     }
 }
+
+2. 
+class grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("------multilevel inheritance-----");
+        System.out.println("Son Properties:");
+        son s =new son();
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("father properties");
+        father f = new father();
+        f.gen1();
+        f.gen2();
+        System.out.println("grandfather properties");
+        grandfather g = new grandfather();
+        g.gen1();
+        
+        
+    }
+}
