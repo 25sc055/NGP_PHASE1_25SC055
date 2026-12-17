@@ -1,3 +1,4 @@
+1.Single Inheritance
 class grandfather{
     void gen1(){
         System.out.println("silver");
