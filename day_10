@@ -10,11 +10,11 @@ class father extends grandfather{
 }
 class Main{
     public static void main (String[] args) {
+        System.out.println("Single inheritance");
         father f = new father();
         grandfather g = new grandfather();
-       
+        g.gen1();
         f.gen2();
-        f.gen1();
-        
+        f.gen1();   
     }
 }
