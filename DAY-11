@@ -165,3 +165,29 @@ switch(n)
 s.display(total);
     }
 }
+5. bank 
+class payment{
+    void pay(){
+        System.out.println("payment should be processed by bank");
+    }
+}
+class gpay extends payment{
+    void pay(){
+        System.out.println("pin is required");
+    }
+}
+class creditcard extends payment{
+    void pay(){
+        System.out.println("Number &expiry date is required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        payment g =new gpay();
+        g.pay();
+        payment n =new creditcard();
+        n.pay();
+        
+        
+    }
+}
