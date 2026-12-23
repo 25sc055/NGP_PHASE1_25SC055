@@ -26,3 +26,22 @@ public static void main (String[] args) {
     display(n);
 }
 }
+
+3)-----------Sum Of n Natural Numbers-----------
+import java .util.*;
+class Main {
+static int sum(int n ){
+    if (n==0)
+    return 0;
+    int res=sum(n-1);
+    return n+res;
+}
+
+public static void main (String[] args) {
+Scanner sc =new Scanner (System .in);
+int n = sc.nextInt();
+    int ans =sum(n);
+    System.out.println("sum of n natural numbers" +ans);
+    
+}
+}
