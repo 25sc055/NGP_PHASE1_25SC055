@@ -502,3 +502,92 @@ public class PriorityQueueDemo {
         pq11.comparator();
     }
 }
+
+VECTOR
+1. add()
+Adds an element to the Vector.
+Vector<Integer> v = new Vector<>();
+v.add(10);
+v.add(20);
+v.add(30);
+2. addElement()
+Adds an element to the Vector.
+v.addElement(40);
+3. get()
+Retrieves an element using its index.
+System.out.println(v.get(0));
+Output: 10
+4. set()
+Replaces an existing element.
+v.set(0, 50);
+5. remove()
+Removes an element using its index.
+v.remove(1);
+6. removeElement()
+Removes the specified element.
+v.removeElement(30);
+7. size()
+Returns the number of elements.
+System.out.println(v.size());
+8. capacity()
+Returns the current capacity of the Vector.
+System.out.println(v.capacity());
+9. contains()
+Checks whether an element is present.
+System.out.println(v.contains(20));
+10. firstElement()
+Returns the first element.
+System.out.println(v.firstElement());
+11. lastElement()
+Returns the last element.
+System.out.println(v.lastElement());
+12. isEmpty()
+Checks whether the Vector is empty.
+System.out.println(v.isEmpty());
+13. clear()
+Removes all elements.
+v.clear();
+14. indexOf()
+Returns the index of the specified element.
+System.out.println(v.indexOf(20));
+15. elementAt()
+Returns the element at the specified index.
+System.out.println(v.elementAt(1));
+
+CODING:
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        Vector<Integer> v = new Vector<>();
+        v.add(10);
+        v.add(20);
+        v.add(30);
+        System.out.println("Add: " + v);
+        v.addElement(40);
+        System.out.println("Add Element: " + v);
+        System.out.println("Get: " + v.get(0));
+        v.set(0, 50);
+        System.out.println("Set: " + v);
+        v.remove(1);
+        System.out.println("Remove: " + v);
+        v.removeElement(30);
+        System.out.println("Remove Element: " + v);
+        System.out.println("Size: " + v.size());
+        System.out.println("Capacity: " + v.capacity());
+        System.out.println("Contains 40: " + v.contains(40));
+        System.out.println("First Element: " + v.firstElement());
+        System.out.println("Last Element: " + v.lastElement());
+        System.out.println("Is Empty: " + v.isEmpty());
+        v.clear();
+        System.out.println("After Clear: " + v);
+        v.add(10);
+        v.add(20);
+        v.add(30);
+        System.out.println("Index Of 20: " + v.indexOf(20));
+        System.out.println("Element At Index 1: " + v.elementAt(1));
+    }
+}
+
