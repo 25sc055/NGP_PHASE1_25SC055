@@ -15,6 +15,7 @@ class Main{
         }
     }
 }
+
 2.***CROSS PATTERN***:
 import java.util.*;
 class Main{
