@@ -1,0 +1,28 @@
+
+1)--------------------TAIL RECURSION---------------
+class Main {
+static void display(int n ){
+    if (n>0){
+        System.out.print(n+" ");
+          display(n-1);
+    }
+}
+public static void main (String[] args) {
+    int n=3;
+    display(n);
+}
+}
+2)-------------------HEAD RECURSION------------------
+class Main {
+static void display(int n ){
+    if (n>0){
+        display(n-1);
+        System.out.print(n+" ");
+          
+    }
+}
+public static void main (String[] args) {
+    int n=3;
+    display(n);
+}
+}
