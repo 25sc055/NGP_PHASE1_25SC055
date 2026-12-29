@@ -1,7 +1,7 @@
 1)-----------DISPLAY------------
 import java.util.*;
 class Node {
-    int data;
+    Node int data;
     Node next;
 
     Node(int d) {
